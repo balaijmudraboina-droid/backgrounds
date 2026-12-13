@@ -1,0 +1,47 @@
+{
+  "repository": "balaijmudraboina-droid/backgrounds",
+  "branch": "main",
+  "baseUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/",
+  "backgrounds": [
+    {
+      "id": "botanical-hush",
+      "name": "Botanical Hush",
+      "category": "Nature",
+      "fileName": "Botanical Hush.webp",
+      "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/Botanical%20Hush.webp",
+      "isDefault": false
+    },
+    {
+      "id": "cosmic-velvet",
+      "name": "Cosmic Velvet",
+      "category": "Space",
+      "fileName": "Cosmic Velvet.webp",
+      "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/Cosmic%20Velvet.webp",
+      "isDefault": false
+    },
+    {
+      "id": "lake-serenity",
+      "name": "Lake Serenity",
+      "category": "Nature",
+      "fileName": "Lake Serenity.webp",
+      "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/Lake%20Serenity.webp",
+      "isDefault": false
+    },
+    {
+      "id": "misty-meadows",
+      "name": "Misty Meadows",
+      "category": "Nature",
+      "fileName": "Misty Meadows.webp",
+      "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/Misty%20Meadows.webp",
+      "isDefault": false
+    },
+    {
+      "id": "morning-dew",
+      "name": "Morning Dew",
+      "category": "Nature",
+      "fileName": "Morning Dew.webp",
+      "url": "https://raw.githubusercontent.com/balaijmudraboina-droid/backgrounds/main/Morning%20Dew.webp",
+      "isDefault": false
+    }
+  ]
+}
